@@ -34,7 +34,13 @@ desc = "[smart-enter] Enter the child directory, or open the file"
 
 [[mgr.prepend_keymap]]
 on   = "<Enter>"
-run  = "shell --block -- nvim %s"
+run  = '''shell --block --
+if [ -n "$NVIM_CWD" ]; then
+  ya emit open
+else
+  nvim %s
+fi
+'''
 desc = "[User] Edit in Neovim"
 
 [[mgr.prepend_keymap]]

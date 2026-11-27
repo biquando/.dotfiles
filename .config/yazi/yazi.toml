@@ -3,15 +3,18 @@ play = [
     { run = "open %s", desc = "Play", orphan = true, for = "macos" }
 ]
 termmd = [
-    { run = "termmd %s", block = true, desc = "View Markdown" },
+    { run = "termmd %s", block = true, desc = "View in termmd" },
 ]
 termpdf = [
-    { run = "termpdf %s", block = true, desc = "View PDF in terminal" },
+    { run = "termpdf %s", block = true, desc = "View in termpdf" },
+]
+terminalbrowser = [
+    { run = "terminal-browser open file://%s", block=true, desc = "View in terminal-browser" },
 ]
 
 [open]
 prepend_rules = [
-    { url = "*.pdf", use = ["open", "termpdf"] },
+    { url = "*.pdf", use = ["terminalbrowser", "open", "termpdf"] },
     { url = "*.md", use = ["termmd", "edit"] },
     { url = "*.markdown", use = ["termmd", "edit"] },
 ]

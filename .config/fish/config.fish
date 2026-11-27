@@ -13,6 +13,8 @@ function __fish_user_interactive
     set -gx D "$HOME/Downloads"
     set -gx N "$HOME/Sync/Notes"
     set -gx O "$HOME/Sync/Research/quantum/08_qir"
+    set -gx OA "$HOME/Sync/Research/quantum/08_qir"
+    set -gx OB "$HOME/Sync/Research/quantum/07_symbolic_execution"
     set -gx Q "$HOME/Sync/Documents/UCLA/26-27/Fall"
     set -gx R "$HOME/Sync/Research/quantum"
     set -gx S "$HOME/Sync"

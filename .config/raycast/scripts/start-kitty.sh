@@ -9,4 +9,8 @@
 # @raycast.icon 🐈
 
 
-open -n -a kitty --args --single-instance -d "$HOME" >/dev/null 2>&1
+open -n -a kitty --args --single-instance -d "$HOME" \
+  -o remember_window_size=no \
+  -o initial_window_width=100c \
+  -o initial_window_height=30c \
+  >/dev/null 2>&1
